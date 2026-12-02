@@ -6,7 +6,7 @@ service, and a block rendered with a Twig template.
 
 ## Requirements
 
-- Drupal 9.1 or Drupal 10
+- Drupal 10 or Drupal 11
 
 ## Installation
 
